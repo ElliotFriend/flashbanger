@@ -10,4 +10,4 @@ test('index page has expected connect buttons', async ({ page }) => {
     await expect(page.getByRole('button', { name: 'Signup' })).toBeVisible();
     await expect(page.getByRole('button', { name: 'Login' })).toBeVisible();
     await expect(page.getByRole('button', { name: 'Logout' })).toBeVisible();
-})
+});

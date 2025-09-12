@@ -27,7 +27,7 @@
     open={drawerState}
     onOpenChange={(e) => (drawerState = e.open)}
     triggerBase="btn-icon preset-tonal"
-    contentBase="bg-surface-900 p-4 space-y-4 shadow-xl w-[480px] h-screen"
+    contentBase="bg-surface-100-900 p-4 space-y-4 shadow-xl w-[480px] h-screen"
     positionerJustify="justify-start"
     positionerAlign=""
     positionerPadding=""

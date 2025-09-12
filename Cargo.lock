@@ -547,6 +547,14 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "28dea519a9695b9977216879a3ebfddf92f1c08c05d984f8996aecd6ecdc811d"
 
 [[package]]
+name = "flashbang-arbitrage"
+version = "0.1.0"
+dependencies = [
+ "moderc3156",
+ "soroban-sdk",
+]
+
+[[package]]
 name = "fnv"
 version = "1.0.7"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -613,13 +621,6 @@ name = "heck"
 version = "0.5.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "2304e00983f87ffb38b55b444b5e3b60a884b5d30c0fca7d82fe33449bbe55ea"
-
-[[package]]
-name = "hello-world"
-version = "0.0.0"
-dependencies = [
- "soroban-sdk",
-]
 
 [[package]]
 name = "hex"
@@ -781,6 +782,13 @@ name = "memchr"
 version = "2.7.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "78ca9ab1a0babb1e7d5695e3530886289c18cf2f87ec19a575a0abdce112e3a3"
+
+[[package]]
+name = "moderc3156"
+version = "0.1.0"
+dependencies = [
+ "soroban-sdk",
+]
 
 [[package]]
 name = "num-bigint"
@@ -1244,9 +1252,9 @@ dependencies = [
 
 [[package]]
 name = "soroban-ledger-snapshot"
-version = "23.0.1"
+version = "23.0.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "845f16b4f451466641cb90276e661eba4061c4836179ca17fc3eb1b50e266af0"
+checksum = "3823372b72cab2e7ff2ced62bbffa11fce8da0713a224f122141558cab174647"
 dependencies = [
  "serde",
  "serde_json",
@@ -1258,9 +1266,9 @@ dependencies = [
 
 [[package]]
 name = "soroban-sdk"
-version = "23.0.1"
+version = "23.0.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f7c11b7f617a5b355ad8eba4c6ace360d735acc45517447ea832ebe176ca90d0"
+checksum = "af0e5bf6702f5952d78c5b2bcd05b0349f9a570cc62028d90dac3710b40cbe65"
 dependencies = [
  "arbitrary",
  "bytes-lit",
@@ -1281,9 +1289,9 @@ dependencies = [
 
 [[package]]
 name = "soroban-sdk-macros"
-version = "23.0.1"
+version = "23.0.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fb4d963b7368dd518e9190ee4785df27c260b9bb765069e6d90898f33f83166d"
+checksum = "b38abe20199c5d9fbff232381aa4e8e83302b34e82e38fbb090f41f1284fc920"
 dependencies = [
  "darling",
  "heck",
@@ -1301,9 +1309,9 @@ dependencies = [
 
 [[package]]
 name = "soroban-spec"
-version = "23.0.1"
+version = "23.0.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "156a0803ed3f91f7ef159152421aec4441d33cf62e78ae4935f690a2c7798fa0"
+checksum = "72526d30f8825b859afa7e0b94549dad05c58a6c928b0763620412744512d7e2"
 dependencies = [
  "base64",
  "stellar-xdr",
@@ -1313,9 +1321,9 @@ dependencies = [
 
 [[package]]
 name = "soroban-spec-rust"
-version = "23.0.1"
+version = "23.0.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "22a49542f65185e4f0040354a1143289d3725df81397114053ce8602fb8c5bee"
+checksum = "9088cb8307dad026cda494971c4f13c76f9427ab26becb7cd691da95dc5e9b1d"
 dependencies = [
  "prettyplease",
  "proc-macro2",

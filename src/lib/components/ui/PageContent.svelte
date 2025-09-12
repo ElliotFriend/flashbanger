@@ -5,7 +5,11 @@
  lot of Tailwind CSS class names and such.
 -->
 
-<div class="flex-auto w-full h-full flex overflow-hidden">
+<script lang="ts">
+    let { children } = $props()
+</script>
+
+<main class="flex-auto w-full h-full flex overflow-hidden">
     <!-- aside goes here if we want a sidebar -->
     <div
         id="page"
@@ -15,9 +19,9 @@
         <main id="page-content" class="flex-auto">
             <div class="flex items-start gap-10 relative p-10">
                 <div class="mx-auto w-full max-w-4xl space-y-4">
-                    <slot />
+                    {@render children()}
                 </div>
             </div>
         </main>
     </div>
-</div>
+</main>

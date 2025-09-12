@@ -21,24 +21,21 @@
      */
     export const menuItems = [
         {
-            name: 'Apple',
-            href: '#',
-            icon: Apple,
+            name: 'Arbitrage',
+            href: '/arbitrage',
+            icon: Coins,
         },
         {
-            name: 'Book',
-            href: '#',
-            icon: Book,
-        },
-        {
-            name: 'Castle',
-            href: '#',
-            icon: Castle,
+            name: 'Leverage',
+            href: '/leverage',
+            icon: Scale,
         },
     ];
 </script>
 
 <script lang="ts">
+    import { page } from '$app/state';
+
     // The "Drawer" is the way we'll describe the responsive menu that can
     // appear on the side of the page for smaller screens (when the header
     // "hamburger button" is clicked).
@@ -47,16 +44,15 @@
     // We import the Icons in this manner to give us faster build and load
     // times. So says the [Lucide Svelte
     // docs](https://lucide.dev/guide/packages/lucide-svelte#example), at least.
-    import Apple from 'lucide-svelte/icons/apple';
-    import Book from 'lucide-svelte/icons/book';
-    import Castle from 'lucide-svelte/icons/castle';
+    import Coins from 'lucide-svelte/icons/coins';
+    import Scale from 'lucide-svelte/icons/scale';
 
     // The "Connect Buttons" component provides buttons and functions for users
     // to signup, login, and logout.
     import ConnectButtons from '$lib/components/ConnectButtons.svelte';
 </script>
 
-<header class="bg-surface-900 border-b-[1px] border-surface-500/20 flex-none shadow-xl z-5">
+<header class="bg-surface-100-900 border-b-[1px] border-surface-500/20 flex-none shadow-xl z-5">
     <div class="flex flex-col space-y-4 p-3 md:p-4">
         <div class="grid grid-cols-[auto_1fr_auto] gap-2 md:gap-8">
             <!-- The "hamburger" button will not appear on large screens -->
@@ -65,20 +61,20 @@
             </div>
             <div class="flex-none flex items-center">
                 <a href="/" title="Dapp homepage">
-                    <span class="text-lg md:text-xl"> Dapp Title </span>
+                    <span class="text-lg md:text-xl"> Flashbang 💥 </span>
                 </a>
             </div>
             <!-- The "topnav" buttons will not appear on medium or smaller screens -->
             <div class="hidden lg:block flex lg:space-x-4">
                 {#each menuItems as item}
                     {@const Icon = item.icon}
-                    <a href={item.href} class="btn hover:preset-filled">
+                    <a href={item.href} class={["btn", page.route.id?.startsWith(item.href) ? "preset-tonal-surface" : "hover:preset-tonal-surface"]}>
                         <span><Icon /></span>
                         <span>{item.name}</span>
                     </a>
                 {/each}
             </div>
-            <!-- The login/logout/signup buttons will always appear in the header -->
+            <!-- The (dis)connect buttons will always appear in the header -->
             <div>
                 <ConnectButtons />
             </div>

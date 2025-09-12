@@ -1,11 +1,12 @@
 [workspace]
 resolver = "2"
 members = [
-  "contracts/*",
+  "contracts/flashbang_arbitrage",
 ]
 
 [workspace.dependencies]
-soroban-sdk = "23.0.1"
+soroban-sdk = "23.0.2"
+moderc3156 = { path = "contracts/moderc3156" }
 
 [profile.release]
 opt-level = "z"
@@ -21,3 +22,8 @@ lto = true
 [profile.release-with-logs]
 inherits = "release"
 debug-assertions = true
+
+# This is how the blend contracts add the dependency.
+# [workspace.dependencies.moderc3156]
+# git = "https://github.com/xycloo/xycloans"
+# rev = "d9a7ae1"
